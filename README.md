@@ -93,22 +93,6 @@ This means the model correctly predicted survival for approximately 82% of passe
 * VS Code
 * Anaconda
 
-## How to Run This Project
-
-1. Clone the repository
-
-git clone https://github.com/YOUR_USERNAME/titanic-ml-project.git
-
-2. Install dependencies
-
-pip install -r requirements.txt
-
-3. Run the notebook
-
-Open:
-
-titanic_analysis.ipynb
-
 ## Project Structure
 
 titanic_project/
