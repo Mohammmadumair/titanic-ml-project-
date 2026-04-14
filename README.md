@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-The project predicts whether a passenger survived the Titanic disaster using machine learning.
+The project predicts whether a passenger survived the Titanic disaster using machine learning
 
 Main goal of this project is to demonstrate a complete machine learning workflow, along with:-
 
